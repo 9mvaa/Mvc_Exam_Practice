@@ -1,0 +1,22 @@
+﻿@model CategoryUpdateVM
+
+
+<main>
+    <div class="container-fluid">
+        <div class="d-sm-flex align-items-center justify-content-between mb-4">
+            <h1 class="h3 mb-0 text-gray-800">Kateqoriya Yarat</h1>
+            <a asp-action="Index" class="btn btn-secondary btn-sm shadow-sm px-4">
+                <i class="fas fa-arrow-left fa-sm text-white-50 mr-2"></i> Back
+            </a>
+        </div>
+    </div>
+    <form asp-action="Update" method="post">
+        <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Category Name</label>
+            <input type="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" asp-for="Name">
+            <span asp-validation-for="Name" class="text-danger"></span>
+            <button type="submit" class="btn btn-success">Update</button>
+            <a asp-action="Index" class="btn btn-warning">Cancel</a>
+        </form>
+    </div>
+</main>

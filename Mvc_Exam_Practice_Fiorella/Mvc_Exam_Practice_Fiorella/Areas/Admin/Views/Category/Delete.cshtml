@@ -1,0 +1,14 @@
+﻿@model Category
+
+<main>
+    <div class="container">
+        <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+            <div class="mb-3">
+                <label class="form-label">Category Name: @Model.Name</label>
+            </div>
+
+            <button type="submit" class="btn btn-danger">Delete</button>
+        </form>
+    </div>
+</main>
+

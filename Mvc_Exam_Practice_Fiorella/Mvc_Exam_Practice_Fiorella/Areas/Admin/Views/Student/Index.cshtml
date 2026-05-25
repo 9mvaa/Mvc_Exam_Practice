@@ -1,0 +1,60 @@
+﻿
+@model IEnumerable<StudentVM>
+
+
+
+<main>
+    <div class="container-fluid">
+        <div class="d-sm-flex align-items-center justify-content-between mb-4">
+            <h1 class="h3 mb-0 text-gray-800">Kateqoriyalar</h1>
+            <a asp-action="Create" class="btn btn-success btn-sm shadow-sm px-4">
+                <i class="fas fa-plus fa-sm text-white-50 mr-2"></i> Create
+            </a>
+        </div>
+
+        <div class="card shadow mb-4">
+            <div class="card-header py-3">
+                <h6 class="m-0 font-weight-bold text-primary">Kateqoriya Siyahısı</h6>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover" width="100%" cellspacing="0">
+                        <thead class="bg-light">
+                            <tr>
+                                <th class="text-dark">Name</th>
+                                <th class="text-dark">Surname</th>
+                                <th class="text-dark">Age</th>
+                                <th class="text-dark">Email</th>
+                                <th class="text-center" style="width: 300px;">Operations</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td class="align-middle font-weight-bold">@item.Name</td>
+                                    <td class="align-middle font-weight-bold">@item.Surname</td>
+                                    <td class="text-center">@item.Age</td>
+                                    <td class="text-center">@item.Email</td>
+                                    <td class="text-center">
+                                        <a class="btn btn-warning btn-sm px-3" href="#">
+                                            Edit
+                                        </a>
+                                        <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-info btn-sm px-3 mx-1">
+                                            Details
+                                        </a>
+                                        <form asp-action="Delete" asp-route-id="@item.Id" method="post" class="d-inline">
+                                            <button type="submit" class="btn btn-danger btn-sm px-3">
+                                                Delete
+                                            </button>
+                                        </form>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

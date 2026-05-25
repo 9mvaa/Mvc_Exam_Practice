@@ -1,0 +1,273 @@
+﻿@model StudentDetailVM
+
+
+@{
+	ViewData["Title"] = "Student Detail";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        font-family: 'Poppins', sans-serif;
+        min-height: 100vh;
+    }
+
+    .main-card {
+        border: none;
+        border-radius: 30px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    }
+
+    .profile-sidebar {
+        background: #4e73df;
+        background: linear-gradient(45deg, #4e73df, #224abe);
+        color: white;
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
+
+    .avatar-container {
+        width: 140px;
+        height: 140px;
+        background: rgba(255, 255, 255, 0.15);
+        border: 5px solid rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 55px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .performance-track {
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 20px;
+        padding: 25px;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .grade-label {
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+        display: block;
+        opacity: 0.9;
+    }
+
+    .grade-value-large {
+        font-size: 2.5rem;
+        font-weight: 800;
+        line-height: 1;
+        margin-bottom: 5px;
+    }
+
+    .progress-neo {
+        height: 8px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        margin: 15px 0;
+        overflow: hidden;
+    }
+
+    .progress-neo-bar {
+        height: 100%;
+        background: #1cc88a;
+        box-shadow: 0 0 15px #1cc88a;
+        border-radius: 10px;
+    }
+
+    .info-content {
+        padding: 40px;
+    }
+
+    .glass-item {
+        background: white;
+        border: 1px solid #edf0f5;
+        border-radius: 20px;
+        padding: 20px;
+        margin-bottom: 15px;
+        display: flex;
+        align-items: center;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+        .glass-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-color: #4e73df;
+        }
+
+    .icon-circle {
+        width: 50px;
+        height: 50px;
+        background: #f0f3ff;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 20px;
+        color: #4e73df;
+        font-size: 1.2rem;
+    }
+
+    .data-label {
+        font-size: 0.75rem;
+        color: #a3a6b5;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .data-text {
+        font-size: 1rem;
+        color: #2d3436;
+        font-weight: 700;
+    }
+
+    .footer-bar {
+        padding: 30px 40px;
+        background: #fcfdfe;
+        border-top: 1px solid #f1f3f7;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .btn-action {
+        padding: 12px 30px;
+        border-radius: 15px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="main-card shadow-lg">
+        <div class="row g-0">
+            <div class="col-lg-4">
+                <div class="profile-sidebar h-100">
+                    <div class="avatar-container">
+                        @Model.Name[0]@Model.Surname[0]
+                    </div>
+
+                    <h3 class="fw-bold mb-1">@Model.Name @Model.Surname</h3>
+                    <span class="badge bg-white rounded-pill px-3 py-2" style="color: #4e73df; font-weight: 700;">
+                        <i class="fas fa-microchip me-1"></i> @Model.Faculty
+                    </span>
+
+                    <div class="performance-track">
+                        <span class="grade-label text-center">Akademik Performans</span>
+                        <div class="text-center">
+                            <div class="grade-value-large">@Model.Grade<small style="font-size: 1.2rem; opacity: 0.7;">%</small></div>
+                            @{
+                                string status = Model.Grade >= 90 ? "Əlaçı" : (Model.Grade >= 70 ? "Yaxşı" : "Kafi");
+                                string color = Model.Grade >= 90 ? "#1cc88a" : (Model.Grade >= 70 ? "#f6c23e" : "#e74a3b");
+                            }
+                            <span style="color: @color; font-weight: bold; font-size: 0.9rem;">
+                                <i class="fas fa-award me-1"></i> @status
+                            </span>
+                        </div>
+
+                        <div class="progress-neo">
+                            <div class="progress-neo-bar" style="width: @Model.Grade.ToString().Replace(",", ".")%; background-color: @color; box-shadow: 0 0 10px @color;"></div>
+                        </div>
+
+                        <div class="d-flex justify-content-between opacity-75 mt-2" style="font-size: 0.7rem;">
+                            <span>0%</span>
+                            <span>Hədəf: 100%</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-auto pt-4 w-100">
+                        <div class="d-flex justify-content-around text-center">
+                            <div>
+                                <h5 class="mb-0">@Model.Age</h5>
+                                <small class="opacity-50">Yaş</small>
+                            </div>
+                            <div style="width: 1px; background: rgba(255,255,255,0.2);"></div>
+                            <div>
+                                <h5 class="mb-0">@Model.Group</h5>
+                                <small class="opacity-50">Group</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="info-content">
+                    <h4 class="mb-4 fw-bold text-secondary">
+                        <i class="fas fa-fingerprint me-2 text-primary"></i> Student Info
+                    </h4>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="glass-item">
+                                <div class="icon-circle"><i class="fas fa-hashtag"></i></div>
+                                <div>
+                                    <div class="data-label">Student ID</div>
+                                    <div class="data-text">#@Model.Id.ToString("D5")</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="glass-item">
+                                <div class="icon-circle"><i class="fas fa-university"></i></div>
+                                <div>
+                                    <div class="data-label">Faculty</div>
+                                    <div class="data-text">@Model.Faculty</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="glass-item">
+                                <div class="icon-circle"><i class="fas fa-envelope-open-text"></i></div>
+                                <div>
+                                    <div class="data-label">Email</div>
+                                    <div class="data-text">@Model.Email</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="glass-item">
+                                <div class="icon-circle"><i class="fas fa-map-marked-alt"></i></div>
+                                <div>
+                                    <div class="data-label">Student Adress</div>
+                                    <div class="data-text">@Model.Adress</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="glass-item">
+                                <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                                <div>
+                                    <div class="data-label">Student Phone</div>
+                                    <div class="data-text">@Model.Phone</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bar">
+                    <a asp-action="Index" class="btn btn-light btn-action text-secondary">
+						<i class="fas fa-chevron-left me-2"></i> Back to List
+                    </a>
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary btn-action shadow">
+                        <i class="fas fa-pen-nib me-2"></i> Edit Student
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

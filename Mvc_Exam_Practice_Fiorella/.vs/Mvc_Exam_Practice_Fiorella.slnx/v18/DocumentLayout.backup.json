@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|c:\\users\\gulay\\onedrive\\desktop\\mvc_exam_practice_fiorellaaaa\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\areas\\admin\\views\\slider\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|solutionrelative:mvc_exam_practice_fiorella\\areas\\admin\\views\\slider\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|c:\\users\\gulay\\onedrive\\desktop\\mvc_exam_practice_fiorellaaaa\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|solutionrelative:mvc_exam_practice_fiorella\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|c:\\users\\gulay\\onedrive\\desktop\\mvc_exam_practice_fiorellaaaa\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|solutionrelative:mvc_exam_practice_fiorella\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|c:\\users\\gulay\\onedrive\\desktop\\mvc_exam_practice_fiorellaaaa\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\mvc_exam_practice_fiorella\\viewmodels\\slider\\sliderupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08840834-22CB-F31E-6B01-08ED935FDD5C}|Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella.csproj|solutionrelative:mvc_exam_practice_fiorella\\viewmodels\\slider\\sliderupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SliderService.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Services\\SliderService.cs",
+              "RelativeDocumentMoniker": "Mvc_Exam_Practice_Fiorella\\Services\\SliderService.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Services\\SliderService.cs",
+              "RelativeToolTip": "Mvc_Exam_Practice_Fiorella\\Services\\SliderService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:54:17.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "RelativeDocumentMoniker": "Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "RelativeToolTip": "Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Views\\Slider\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T03:37:34.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SliderUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\ViewModels\\Slider\\SliderUpdateVM.cs",
+              "RelativeDocumentMoniker": "Mvc_Exam_Practice_Fiorella\\ViewModels\\Slider\\SliderUpdateVM.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\ViewModels\\Slider\\SliderUpdateVM.cs",
+              "RelativeToolTip": "Mvc_Exam_Practice_Fiorella\\ViewModels\\Slider\\SliderUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:31:14.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\Gulay\\OneDrive\\Desktop\\Mvc_Exam_Practice_Fiorellaaaa\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "Mvc_Exam_Practice_Fiorella\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:28:22.336Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
